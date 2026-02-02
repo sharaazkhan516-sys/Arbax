@@ -1,0 +1,2 @@
+# Arbax
+AI generator
